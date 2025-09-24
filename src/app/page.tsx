@@ -4,6 +4,7 @@ import { BenefitsSection } from '@/components/landing/BenefitsSection';
 import { FeaturesSection } from '@/components/landing/FeaturesSection';
 import { TestimonialsSection } from '@/components/landing/TestimonialsSection';
 import { CtaFooterSection } from '@/components/landing/CtaFooterSection';
+import { OurClientsSection } from '@/components/landing/OurClientsSection';
 
 export default function Home() {
   return (
@@ -14,6 +15,7 @@ export default function Home() {
         <BenefitsSection />
         <FeaturesSection />
         <TestimonialsSection />
+        <OurClientsSection />
         <CtaFooterSection />
       </main>
     </div>

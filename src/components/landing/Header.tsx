@@ -13,6 +13,7 @@ export function Header() {
     { href: '#features', label: 'Features' },
     { href: '#benefits', label: 'Benefits' },
     { href: '#testimonials', label: 'Testimonials' },
+    { href: '#clients', label: 'Clients' },
   ];
 
   return (
