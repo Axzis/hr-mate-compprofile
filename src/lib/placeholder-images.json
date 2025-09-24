@@ -1,3 +1,52 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-desktop",
+      "description": "HRMate dashboard on a desktop computer",
+      "imageUrl": "https://images.unsplash.com/photo-1691725909676-105654d24649?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxkYXNoYm9hcmQlMjB1aXxlbnwwfHx8fDE3NTg1ODgxMjV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dashboard ui"
+    },
+    {
+      "id": "hero-mobile",
+      "description": "HRMate dashboard on a mobile phone",
+      "imageUrl": "https://images.unsplash.com/photo-1586953208448-b95a79798f07?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtb2JpbGUlMjB1aXxlbnwwfHx8fDE3NTg2MjExNTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mobile ui"
+    },
+    {
+      "id": "feature-automation",
+      "description": "Illustration for automation feature",
+      "imageUrl": "https://images.unsplash.com/photo-1752614672115-adcf3e2596af?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxhdXRvbWF0aW9uJTIwcm9ib3R8ZW58MHx8fHwxNzU4Njc4MDI2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "automation robot"
+    },
+    {
+      "id": "feature-payroll",
+      "description": "Illustration for payroll management feature",
+      "imageUrl": "https://images.unsplash.com/photo-1678693361474-d9aa8a7a96cc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxwYXlyb2xsJTIwbW9uZXl8ZW58MHx8fHwxNzU4Njc4MDI2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "payroll money"
+    },
+    {
+      "id": "feature-performance",
+      "description": "Illustration for performance tracking feature",
+      "imageUrl": "https://images.unsplash.com/photo-1548967136-609936a3088b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxwZXJmb3JtYW5jZSUyMGNoYXJ0fGVufDB8fHx8MTc1ODY3ODAyNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "performance chart"
+    },
+    {
+      "id": "testimonial-avatar-1",
+      "description": "Avatar for a client testimonial",
+      "imageUrl": "https://images.unsplash.com/photo-1654110455429-cf322b40a906?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8YXZhdGFyJTIwcG9ydHJhaXR8ZW58MHx8fHwxNzU4Njc4MDI2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "avatar portrait"
+    },
+    {
+      "id": "testimonial-avatar-2",
+      "description": "Avatar for a client testimonial",
+      "imageUrl": "https://images.unsplash.com/photo-1654110455429-cf322b40a906?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8YXZhdGFyJTIwcG9ydHJhaXR8ZW58MHx8fHwxNzU4Njc4MDI2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "avatar portrait"
+    },
+    {
+      "id": "testimonial-avatar-3",
+      "description": "Avatar for a client testimonial",
+      "imageUrl": "https://images.unsplash.com/photo-1630841539293-bd20634c5d72?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxhdmF0YXIlMjBwb3J0cmFpdHxlbnwwfHx8fDE3NTg2NzgwMjZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "avatar portrait"
+    }
+  ]
 }
