@@ -3,85 +3,85 @@
     {
       "id": "hero-desktop",
       "description": "HRMate dashboard on a desktop computer",
-      "imageUrl": "https://images.unsplash.com/photo-1526628953301-3e589a6a8b74?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxmbGF0JTIwZGFzaGJvYXJkJTIwdWl8ZW58MHx8fHwxNzU5MjM4NjMxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1750056393300-102f7c4b8bc2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxkYXNoYm9hcmQlMjBpbGx1c3RyYXRpb258ZW58MHx8fHwxNzU4NjM0NjcxfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "dashboard illustration"
     },
     {
       "id": "hero-mobile",
       "description": "HRMate dashboard on a mobile phone",
-      "imageUrl": "https://images.unsplash.com/photo-1587440871875-191322ee64b0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxmbGF0JTIwbW9iaWxlJTIwYXBwfGVufDB8fHx8MTc1OTIzODYzMXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1662131732406-be1a8da42b7a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxtb2JpbGUlMjBpbGx1c3RyYXRpb258ZW58MHx8fHwxNzU4Njc4NTA4fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "mobile illustration"
     },
     {
       "id": "feature-automation",
       "description": "Illustration for automation feature",
-      "imageUrl": "https://images.unsplash.com/photo-1620496129849-5a823c4a0a80?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhdXRvbWF0aW9uJTIwZmxhdCUyMGlsbHVzdHJhdGlvbnxlbnwwfHx8fDE3NTkyMzg4ODh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1516192518150-0d8fee5425e3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxhdXRvbWF0aW9uJTIwaWxsdXN0cmF0aW9ufGVufDB8fHx8MTc1ODY3ODUwOHww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "automation illustration"
     },
     {
       "id": "feature-payroll",
       "description": "Illustration for payroll management feature",
-      "imageUrl": "https://images.unsplash.com/photo-1620245227696-21a41a4a15a7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwYXlyb2xsJTIwZmxhdCUyMGlsbHVzdHJhdGlvbnxlbnwwfHx8fDE3NTkyMzg4ODh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1565194637906-8f45f3351a5d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwYXlyb2xsJTIwaWxsdXN0cmF0aW9ufGVufDB8fHx8MTc1ODY3ODUwOHww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "payroll illustration"
     },
     {
       "id": "feature-performance",
       "description": "Illustration for performance tracking feature",
-      "imageUrl": "https://images.unsplash.com/photo-1620245227318-6c8491323f85?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwZXJmb3JtYW5jZSUyMGNoYXJ0JTIwZmxhdCUyMGlsbHVzdHJhdGlvbnxlbnwwfHx8fDE3NTkyMzg4ODh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1701786778853-5ed1e11bfcd0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cGVyZm9ybWFuY2UlMjBjaGFydHxlbnwwfHx8fDE3NTg2NzgwMjZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "performance chart"
     },
     {
       "id": "testimonial-avatar-1",
       "description": "Avatar of Sarah Johnson",
-      "imageUrl": "https://images.unsplash.com/photo-1634926878768-2a5b3c42f139?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxmbGF0JTIwYXZhdGFyJTIwd29tYW58ZW58MHx8fHwxNzU5MjM4ODg4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1663893364107-a6ecd06cf615?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8d29tYW4lMjBhdmF0YXJ8ZW58MHx8fHwxNzU4NTg0Mzk1fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "woman avatar"
     },
     {
       "id": "testimonial-avatar-2",
       "description": "Avatar of Michael Chen",
-      "imageUrl": "https://images.unsplash.com/photo-1634926878768-2a5b3c42f139?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtYW4lMjBmbGF0JTIwYXZhdGFyfGVufDB8fHx8MTc1OTIzODg4OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1599566150163-29194dcaad36?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxtYW4lMjBhdmF0YXJ8ZW58MHx8fHwxNzU4NTkyOTA0fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "man avatar"
     },
     {
       "id": "testimonial-avatar-3",
       "description": "Avatar of Emily Rodriguez",
-      "imageUrl": "https://images.unsplash.com/photo-1634926878768-2a5b3c42f139?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx3b21hbiUyMGZsYXQlMjBhdmF0YXJ8ZW58MHx8fHwxNzU5MjM4ODg4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1569913486515-b74bf7751574?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHx3b21hbiUyMGF2YXRhcnxlbnwwfHx8fDE3NTg1ODQzOTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "woman avatar"
     },
     {
       "id": "client-logo-1",
       "description": "Innovate Inc. company logo",
-      "imageUrl": "https://images.unsplash.com/photo-1611117775531-e0994b7f8c6b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxmbGF0JTIwbG9nb3xlbnwwfHx8fDE3NTkyMzg4ODh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1747862712508-e1290330085f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxhYnN0cmFjdCUyMGxvZ298ZW58MHx8fHwxNzU4NTg0MjExfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "abstract logo"
     },
     {
       "id": "client-logo-2",
       "description": "TechCorp company logo",
-      "imageUrl": "https://images.unsplash.com/photo-1611117775531-e0994b7f8c6b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxmYWJzdHJhY3QlMjBsb2dvfGVufDB8fHx8MTc1OTIzODg4OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1741162917720-adc367c3af75?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxnZW9tZXRyaWMlMjBsb2dvfGVufDB8fHx8MTc1ODYwNjYxMnww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "geometric logo"
     },
     {
       "id": "client-logo-3",
       "description": "Creative Co. company logo",
-      "imageUrl": "https://images.unsplash.com/photo-1611117775531-e0994b7f8c6b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxhYnN0cmFjdCUyMGxvZ298ZW58MHx8fHwxNzU5MjM4ODg4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1689852501130-e89d9e54aa41?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjb2xvcmZ1bCUyMGxvZ298ZW58MHx8fHwxNzU4NjA2NjEyfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "colorful logo"
     },
     {
       "id": "client-logo-4",
       "description": "Solutions Ltd. company logo",
-      "imageUrl": "https://images.unsplash.com/photo-1611117775531-e0994b7f8c6b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxhYnN0cmFjdCUyMGxvZ298ZW58MHx8fHwxNzU5MjM4ODg4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1628841220664-fbc764500e3d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxtaW5pbWFsaXN0JTIwbG9nb3xlbnwwfHx8fDE3NTg1OTgwMjJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "minimalist logo"
     },
     {
       "id": "client-logo-5",
       "description": "Global Co company logo",
-      "imageUrl": "https://images.unsplash.com/photo-1611117775531-e0994b7f8c6b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxhYnN0cmFjdCUyMGxvZ298ZW58MHx8fHwxNzU5MjM4ODg4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1633421878789-30435a5f7ea8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Z2xvYmUlMjBsb2dvfGVufDB8fHx8MTc1ODY3ODM2NHww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "globe logo"
     },
     {
       "id": "client-logo-6",
       "description": "Quantum Inc company logo",
-      "imageUrl": "https://images.unsplash.com/photo-1611117775531-e0994b7f8c6b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxhYnN0cmFjdCUyMGxvZ298ZW58MHx8fHwxNzU5MjM4ODg4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1594136324914-0216d32fad9a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8dGVjaCUyMGxvZ298ZW58MHx8fHwxNzU4Njc4MzY0fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "tech logo"
     }
   ]
