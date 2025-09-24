@@ -40,7 +40,7 @@ const testimonials = [
 
 export function TestimonialsSection() {
   return (
-    <section id="testimonials" className="h-full snap-start w-full flex flex-col items-center justify-center bg-secondary/50 py-12 md:py-24">
+    <section id="testimonials" className="min-h-screen w-full flex flex-col items-center justify-center bg-secondary/50 py-12 md:py-24">
       <div className="container px-4 md:px-6 text-center">
         <h2 className="text-3xl md:text-4xl font-bold font-headline tracking-tight text-primary">
           Loved by HR Professionals Worldwide
@@ -60,10 +60,10 @@ export function TestimonialsSection() {
             {testimonials.map((testimonial) => {
               const avatar = PlaceHolderImages.find((img) => img.id === testimonial.avatarId);
               return (
-                <CarouselItem key={testimonial.id}>
+                <CarouselItem key={testimonial.id} className="md:basis-1/2 lg:basis-1/2">
                   <div className="p-1">
-                    <Card className="h-full">
-                      <CardContent className="pt-6">
+                    <Card className="h-full flex flex-col">
+                      <CardContent className="pt-6 flex-grow">
                         <blockquote className="text-lg italic text-foreground/80">
                           “{testimonial.quote}”
                         </blockquote>
@@ -92,8 +92,8 @@ export function TestimonialsSection() {
               );
             })}
           </CarouselContent>
-          <CarouselPrevious />
-          <CarouselNext />
+          <CarouselPrevious className="hidden sm:flex"/>
+          <CarouselNext className="hidden sm:flex"/>
         </Carousel>
       </div>
     </section>

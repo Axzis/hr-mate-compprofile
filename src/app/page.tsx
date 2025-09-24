@@ -9,7 +9,7 @@ export default function Home() {
   return (
     <div className="flex flex-col min-h-screen bg-background">
       <Header />
-      <main className="flex-1 h-[calc(100vh-4rem)] mt-16 snap-y snap-mandatory overflow-y-auto overflow-x-hidden">
+      <main className="flex-1">
         <HeroSection />
         <BenefitsSection />
         <FeaturesSection />

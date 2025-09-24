@@ -21,7 +21,7 @@ const benefits = [
 
 export function BenefitsSection() {
   return (
-    <section id="benefits" className="h-full snap-start w-full flex flex-col items-center justify-center py-12 md:py-24">
+    <section id="benefits" className="min-h-screen w-full flex flex-col items-center justify-center py-12 md:py-24">
       <div className="container px-4 md:px-6 text-center">
         <h2 className="text-3xl md:text-4xl font-bold font-headline tracking-tight text-primary">
           Everything You Need, Nothing You Don't

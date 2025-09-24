@@ -40,7 +40,7 @@ const features = [
 
 export function FeaturesSection() {
   return (
-    <section id="features" className="h-full snap-start w-full flex flex-col items-center justify-center py-12 md:py-24">
+    <section id="features" className="min-h-screen w-full flex flex-col items-center justify-center py-12 md:py-24">
       <div className="container px-4 md:px-6">
         <div className="text-center mb-16">
           <h2 className="text-3xl md:text-4xl font-bold font-headline tracking-tight text-primary">
@@ -55,11 +55,9 @@ export function FeaturesSection() {
           {features.map((feature, index) => (
             <div
               key={feature.id}
-              className={`grid md:grid-cols-2 gap-12 items-center ${
-                index % 2 !== 0 ? 'md:grid-flow-col-dense' : ''
-              }`}
+              className={`grid md:grid-cols-2 gap-12 items-center`}
             >
-              <div className={`space-y-4 ${index % 2 !== 0 ? 'md:col-start-2' : ''}`}>
+              <div className={`space-y-4 ${index % 2 !== 0 ? 'md:order-last' : ''}`}>
                 <h3 className="text-2xl font-bold font-headline text-primary">{feature.title}</h3>
                 <p className="text-foreground/80">{feature.description}</p>
                 <ul className="space-y-2">
@@ -72,7 +70,7 @@ export function FeaturesSection() {
                 </ul>
               </div>
               {feature.image && (
-                <div className={`flex items-center justify-center ${index % 2 !== 0 ? 'md:col-start-1' : ''}`}>
+                <div className="flex items-center justify-center">
                   <Image
                     src={feature.image.imageUrl}
                     alt={feature.image.description}

@@ -4,7 +4,7 @@ import Link from 'next/link';
 
 export function CtaFooterSection() {
   return (
-    <section id="cta" className="h-full snap-start w-full flex flex-col justify-center bg-primary text-primary-foreground">
+    <section id="cta" className="min-h-screen w-full flex flex-col justify-center bg-primary text-primary-foreground">
       <div className="container flex-1 flex flex-col items-center justify-center text-center px-4 md:px-6">
         <h2 className="text-4xl md:text-5xl font-bold font-headline tracking-tight">
           Ready to Transform Your HR?

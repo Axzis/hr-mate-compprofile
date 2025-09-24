@@ -5,12 +5,11 @@ import { ChevronRight } from 'lucide-react';
 
 export function HeroSection() {
   const desktopImage = PlaceHolderImages.find((img) => img.id === 'hero-desktop');
-  const mobileImage = PlaceHolderImages.find((img) => img.id === 'hero-mobile');
 
   return (
     <section
       id="hero"
-      className="h-full snap-start w-full flex items-center justify-center bg-background"
+      className="min-h-screen w-full flex items-center justify-center bg-background pt-16"
     >
       <div className="container px-4 md:px-6 grid md:grid-cols-2 gap-8 lg:gap-16 items-center">
         <div className="space-y-6 text-center md:text-left">
@@ -41,18 +40,6 @@ export function HeroSection() {
                 className="rounded-xl shadow-2xl object-cover"
                 data-ai-hint={desktopImage.imageHint}
                 priority
-              />
-            </div>
-          )}
-          {mobileImage && (
-            <div className="absolute -bottom-8 -right-8 w-1/3 max-w-[150px] transform-gpu transition-transform duration-500 hover:scale-110 hover:rotate-3 hidden lg:block">
-              <Image
-                src={mobileImage.imageUrl}
-                alt={mobileImage.description}
-                width={300}
-                height={600}
-                className="rounded-xl shadow-2xl object-cover"
-                data-ai-hint={mobileImage.imageHint}
               />
             </div>
           )}
